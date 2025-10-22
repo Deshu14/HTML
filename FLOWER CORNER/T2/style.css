@@ -1,0 +1,25 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+  }
+  
+  .hero {
+    background: url('https://images.unsplash.com/photo-1587502537745-80b269dd9f18?auto=format&fit=crop&w=1600&q=80') no-repeat center center;
+    background-size: cover;
+    height: 60vh;
+  }
+  
+  .card-title {
+    font-weight: 600;
+    font-size: 1.2rem;
+  }
+  
+  footer i {
+    font-size: 1.2rem;
+    transition: color 0.3s;
+  }
+  
+  footer i:hover {
+    color: #d4fcd3;
+  }
+  
